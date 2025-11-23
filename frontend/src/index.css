@@ -1,0 +1,125 @@
+:root{
+  --bg: #f0f2f5;
+  --card: #fff;
+  --text: #222;
+  --muted: #666;
+  --primary: #3b82f6;
+  --danger: #ef4444;
+  --accent: #f59e0b;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  font-family: Inter, Arial, sans-serif;
+  color:var(--text);
+}
+
+/* dark mode */
+body.dark {
+  --bg: #0b1220;
+  --card: #0f1724;
+  --text: #e6eef8;
+  --muted: #9aa6b2;
+  --primary: #60a5fa;
+  --danger: #fb7185;
+  --accent: #fbbf24;
+}
+
+.container {
+  max-width: 760px;
+  margin: 36px auto;
+  padding: 0 16px;
+}
+
+.topbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: 12px;
+}
+
+.card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+}
+
+.add-row, .search-row {
+  display:flex;
+  gap:8px;
+  margin-bottom:10px;
+}
+
+input[type="text"], input:not([type]) , .add-row input, .search-row input {
+  flex:1;
+  padding: 10px 12px;
+  border-radius:8px;
+  border:1px solid rgba(0,0,0,0.08);
+  background: transparent;
+  color: var(--text);
+  outline: none;
+}
+
+.btn {
+  background: var(--primary);
+  color: white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.btn.small { padding:6px 8px; font-size:0.9rem; }
+.btn.danger, .btn.small.danger { background: var(--danger); }
+
+.todo-list { list-style:none; padding:0; margin:0; }
+.todo-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:8px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.02), transparent);
+}
+.todo-item.completed .todo-text {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-text { margin-left:10px; }
+
+.item-actions button { margin-left:8px; }
+
+.auth-wrap {
+  display:flex;
+  height:100vh;
+  align-items:center;
+  justify-content:center;
+  background: var(--bg);
+}
+
+.auth-card {
+  background: var(--card);
+  padding:24px;
+  border-radius:10px;
+  width: 360px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+}
+
+.auth-card input {
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.08);
+}
+
+.error {
+  background: rgba(255,0,0,0.06);
+  color: var(--danger);
+  padding:8px;
+  border-radius:6px;
+  margin-bottom:8px;
+}
